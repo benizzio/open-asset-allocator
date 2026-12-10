@@ -213,12 +213,12 @@ assessing portfolio vs. plan situation through time, helping re-balancing decisi
 
 #### Beta - Phase 3
 
-- [] Infra:
-    - [] multi-user capabilities (anonymous tokens), with portfolios per user
-    - [] security (auth, data encryption)
-    - [] local installation for simple desktop use
-    - [] help to set up a local secure enviroment in a home lab
-    - [] general orientations to set up a self-hosted cloud environment
+- [ ] Infra:
+    - [ ] multi-user capabilities (anonymous tokens), with portfolios per user
+    - [ ] security (auth, data encryption)
+    - [ ] local installation for simple desktop use
+    - [ ] help to set up a local secure enviroment in a home lab
+    - [ ] general orientations to set up a self-hosted cloud environment
 - Portfolio management:
     - [ ] add structure management (add/remove hierarchy levels)
 - Portfolio history
