@@ -12,7 +12,7 @@
     "globals": "^17.15.0",
     "http-proxy-middleware": "^4.2.2",
     "parcel": "^2.16.4",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "typescript-eslint": "^8.75.0"
   },
