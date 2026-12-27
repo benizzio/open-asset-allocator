@@ -4,7 +4,7 @@ FROM cosmtrek/air@sha256:b84ac844b47273747a57732de98706c28b38c7adc181d16e5064202
 
 RUN go install github.com/go-delve/delve/cmd/dlv@v1.27.0
 
-FROM golang:1.27.4
+FROM golang:1.27.5
 LABEL authors="benizzio, OpenCode"
 
 WORKDIR /backend/src
