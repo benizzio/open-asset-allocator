@@ -1,4 +1,4 @@
-# Graph Report - open-asset-allocator  (2026-11-22)
+# Graph Report - open-asset-allocator  (2027-01-02)
 
 ## Corpus Check
 - cluster-only mode — file stats not available
@@ -9,7 +9,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `827b3315`
+- Built from commit: `5be77abb`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
